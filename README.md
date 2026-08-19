@@ -1,4 +1,4 @@
-## 🏦 Banking Data Analysis — Risk, Fraud & Branch Performance
+## 🏦 Banking Data Analysis — Risk & Fraud Analysis
 
 Analyzing deposits, loans, cards, and customer support for a synthetic retail bank ("PrimeBank" in the dashboard) to surface credit risk, fraud exposure, and branch performance using SQL, Power BI, and Excel.
 
